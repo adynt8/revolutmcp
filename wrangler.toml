@@ -1,0 +1,7 @@
+name = "revolut-mcp-server"
+compatibility_date = "2024-04-01"
+main = "src/index.ts"
+
+[vars]
+REVOLUT_API_URL = "https://sandbox-b2b.revolut.com/api/1.0"
+# Set REVOLUT_API_KEY via 'npx wrangler secret put REVOLUT_API_KEY'
